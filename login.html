@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tela de Login</title>
+    <!-- liga o mesmo CSS da tela inicial (o arquivo ainda vai receber as regras do login) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <header> <!--Cabeçalho-->
+            <h1>Tela de login</h1>
+
+            <!-- botão de tema: mesmo id da tela inicial, então o JavaScript funciona aqui também -->
+            <nav class="menu">
+                <button type="button" class="botao" id="btn-tema" aria-label="Mudar tema">💡</button>
+            </nav>
+        </header>
+        <main> <!--Conteudo principal-->
+            <!-- caixa da esquerda: só a foto, igual à tela inicial -->
+            <div class="lado-foto">
+                <img src="Emblema Nexus_ Coroa e Navalha.png" alt="Logo barbearia" class="foto">
+            </div>
+            <!-- caixa da direita: o formulário -->
+            <div class="lado-texto">
+                <form>
+                    <!-- label: o "for" tem o mesmo valor do id do input -->
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+                    <!-- type="tel": abre o teclado numérico no celular -->
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="Digite seu telefone" required>
+                    <!-- type="email": o navegador confere se tem formato de e-mail -->
+                    <label for="e-mail">E-mail</label>
+                    <input type="email" id="e-mail" name="e-mail" placeholder="Digite seu e-mail" required>
+                    <!-- espaços que o JavaScript vai preencher depois (p no lugar de h2, h3 e h4) -->
+                    <p id="nomeinsert"></p>
+                    <p id="telefoneinsert"></p>
+                    <p id="e-mailinsert"></p>
+                    <!-- id diferente de "btn-entrar", que é o da tela inicial -->
+                    <button type="button" class="botao" id="btn-acessar">Acessar</button>
+                   <a href="index.html" class="botao-link">Voltar</a>
+                </form>
+            </div>
+
+        </main>
+
+        <footer> <!--rodapé-->
+            <p>© 2026 Barbearia Nexus</p>
+        </footer>
+    </div>
+    <!-- liga o JavaScript, logo antes de fechar o body -->
+    <script src="login.js"></script>
+</body>
+</html>

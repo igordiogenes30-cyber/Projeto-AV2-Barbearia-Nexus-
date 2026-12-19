@@ -1,0 +1,422 @@
+/* =========================================
+   CONFIGURAÇÃO GERAL (Todas as páginas)
+   ========================================= */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #28404F, #0E161C);
+    color: #eef3f6;
+    font-family: Arial, sans-serif;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 25px 30px;
+}
+
+h2 {
+    color: #ffffff;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* =========================================
+   CABEÇALHO E MENU
+   ========================================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid rgba(238, 243, 246, 0.15);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.menu a {
+    color: #eef3f6;
+    text-decoration: none;
+    padding: 9px 14px;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.menu a:hover {
+    color: #35b8f5;
+    background: rgba(53, 184, 245, 0.12);
+}
+
+/* Botões padrão (Login, Acessar, Tema) */
+.botao,
+form button {
+    width: auto;
+    padding: 12px 20px;
+    background-color: #0e161c;
+    color: #ffffff;
+    border: 1px solid rgba(53, 184, 245, 0.4);
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.botao:hover,
+form button:hover {
+    background-color: #35b8f5;
+    color: #0e161c;
+}
+
+#btn-tema {
+    padding: 10px 14px;
+}
+
+/* Esconde o botão hambúrguer (☰) no computador */
+.menu-toggle {
+    display: none;
+    width: auto;
+    padding: 10px 14px;
+    background-color: #0e161c;
+    color: #eef3f6;
+    border: 1px solid rgba(53, 184, 245, 0.4);
+    border-radius: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* =========================================
+   PÁGINA INICIAL (index.html) E LOGIN (login.html)
+   ========================================= */
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.foto {
+    width: 280px;
+    height: 280px;
+    object-fit: contain;
+    border-radius: 50%;
+    background-color: #050505;
+    border: 2px solid rgba(53, 184, 245, 0.3);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.lado-texto {
+    max-width: 550px;
+}
+
+/* Formulário de Login */
+form {
+    width: 320px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 16px;
+    background-color: #0E161C;
+    color: #eef3f6;
+    border: 1px solid #4da3d4;
+    border-radius: 10px;
+    font-family: inherit;
+}
+
+form button {
+    width: 100%;
+    padding: 14px;
+}
+
+.botao-link {
+    display: inline-block;
+    width: 100%;
+    margin-top: 12px;
+    padding: 14px;
+    background-color: rgba(14, 22, 28, 0.6);
+    color: #eef3f6;
+    border: 1px solid rgba(238, 243, 246, 0.3);
+    border-radius: 12px;
+    text-decoration: none;
+    text-align: center;
+    font-weight: bold;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.botao-link:hover {
+    background-color: #eef3f6;
+    color: #0e161c;
+}
+
+/* =========================================
+   PÁGINA PRINCIPAL (principal.html)
+   ========================================= */
+main.principal {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 45px;
+    margin-top: 35px;
+}
+
+main.principal section {
+    padding-bottom: 35px;
+    border-bottom: 1px solid rgba(238, 243, 246, 0.12);
+}
+
+main.principal section:last-child {
+    border-bottom: none;
+}
+
+main.principal h2 {
+    margin-top: 0;
+    margin-bottom: 18px;
+    font-size: 24px;
+    color: #35b8f5;
+}
+
+/* Secção Sobre nós */
+.sobre {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.foto-pequena {
+    width: 200px;
+    height: 200px;
+    flex-shrink: 0;
+}
+
+/* Secção Diferenciais (etiquetas) */
+.habilidades {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.habilidades li {
+    padding: 10px 18px;
+    background-color: rgba(53, 184, 245, 0.14);
+    border: 1px solid rgba(53, 184, 245, 0.35);
+    border-radius: 25px;
+    color: #eef3f6;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Secção Serviços e Valores (cards lado a lado) */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    padding: 22px;
+    background-color: rgba(5, 12, 17, 0.45);
+    border: 1px solid rgba(53, 184, 245, 0.25);
+    border-radius: 14px;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: #35b8f5;
+}
+
+.card h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #ffffff;
+    font-size: 18px;
+}
+
+.card p {
+    margin: 0;
+    color: #c4d0d7;
+    font-size: 14px;
+}
+
+/* Secção Agendamento e Contato */
+.contatos {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.contatos a {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #168fc7;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.contatos a:hover {
+    background-color: #35b8f5;
+    color: #0e161c;
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   RODAPÉ
+   ========================================= */
+footer {
+    text-align: center;
+    font-size: 14px;
+    color: #8fa3b0;
+    padding-top: 20px;
+    border-top: 1px solid rgba(238, 243, 246, 0.12);
+}
+
+/* =========================================
+   TEMA CLARO (.tema-claro)
+   ========================================= */
+body.tema-claro {
+    background: #f4f7fa;
+    color: #1a2a33;
+}
+
+body.tema-claro header,
+body.tema-claro main.principal section,
+body.tema-claro footer {
+    border-color: rgba(26, 42, 51, 0.15);
+}
+
+body.tema-claro h2,
+body.tema-claro main.principal h2 {
+    color: #1f6f9f;
+}
+
+body.tema-claro .menu a {
+    color: #1a2a33;
+}
+
+body.tema-claro .menu a:hover {
+    color: #1f6f9f;
+    background: rgba(31, 111, 159, 0.1);
+}
+
+body.tema-claro .habilidades li {
+    background-color: rgba(31, 111, 159, 0.1);
+    border-color: rgba(31, 111, 159, 0.3);
+    color: #1a2a33;
+}
+
+body.tema-claro .card {
+    background-color: #ffffff;
+    border-color: rgba(31, 111, 159, 0.25);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+body.tema-claro .card h3 {
+    color: #1a2a33;
+}
+
+body.tema-claro .card p {
+    color: #4a5d68;
+}
+
+body.tema-claro input {
+    background-color: #ffffff;
+    color: #1a2a33;
+}
+
+body.tema-claro .botao-link {
+    background-color: #e2e8f0;
+    color: #1a2a33;
+}
+
+body.tema-claro footer {
+    color: #5a6b76;
+}
+
+/* =========================================
+   RESPONSIVIDADE (Telemóvel e Tablet)
+   ========================================= */
+@media (max-width: 768px) {
+    header {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .menu-principal {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        padding-top: 10px;
+    }
+
+    .menu-principal.ativo {
+        display: flex;
+    }
+
+    main,
+    .sobre {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .lado-texto,
+    form {
+        width: 100%;
+    }
+
+    .habilidades,
+    .contatos {
+        justify-content: center;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}

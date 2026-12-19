@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbearia Nexus - Tela Principal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <header> <!-- Cabeçalho com o menu -->
+            <h1>Barbearia Nexus</h1>
+
+            <!-- Botão para abrir/fechar menu no celular -->
+            <button type="button" class="menu-toggle" id="btn-menu" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+            <!-- Menu de navegação adaptado -->
+            <nav class="menu menu-principal" id="menu">
+                <a href="#sobre">A Barbearia</a>
+                <a href="#diferenciais">Diferenciais</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#contato">Agendar</a>
+                <a href="index.html">Sair</a>
+                <button type="button" class="botao" id="btn-tema" aria-label="Mudar tema">💡</button>
+            </nav>
+        </header>
+
+        <main class="principal"> <!-- Conteúdo principal -->
+
+            <!-- Sobre a barbearia: foto do espaço ou do barbeiro e texto -->
+            <section id="sobre" class="sobre">
+                <img src="Emblema Nexus_ Coroa e Navalha.png" alt="Logo Barbearia Nexus" class="foto foto-pequena">
+                <div>
+                    <h2>Sobre nós</h2>
+                    <p>
+                        Bem-vindo à nossa barbearia! Unimos a tradição da navalha e toalha quente com as tendências mais modernas de corte masculino. Um ambiente feito para você relaxar, tomar uma bebida gelada e sair com o visual renovado.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Diferenciais: cada li vira uma etiqueta no CSS -->
+            <section id="diferenciais">
+                <h2>Nossos Diferenciais</h2>
+                <ul class="habilidades">
+                    <li>Toalha Quente</li>
+                    <li>Cerveja & Café</li>
+                    <li>Ambiente Climatizado</li>
+                    <li>Wi-Fi Grátis</li>
+                    <li>Hora Marcada</li>
+                    <li>Produtos Premium</li>
+                </ul>
+            </section>
+
+            <!-- Serviços: usando cards para mostrar cortes e preços -->
+            <section id="servicos">
+                <h2>Serviços e Valores</h2>
+                <div class="cards">
+                    <article class="card">
+                        <h3>Corte Masculino - R$ 40</h3>
+                        <p>Corte na tesoura ou máquina, degradê (fade), acabamento na navalha e finalização com pomada.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Barba Completa - R$ 35</h3>
+                        <p>Modelagem, hidratação com óleo essencial, toalha quente e alinhamento preciso na navalha.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Combo Corte + Barba - R$ 65</h3>
+                        <p>O pacote completo para renovar o visual com desconto especial e sobrancelha de brinde.</p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Contato e Agendamento: trocar pelos links reais da barbearia -->
+            <section id="contato">
+                <h2>Agendamento e Contato</h2>
+                <p>Garanta seu horário ou tire dúvidas direto pelo nosso WhatsApp.</p>
+                <ul class="contatos">
+                    <li><a href="https://wa.me/5585999999999" target="_blank" rel="noopener noreferrer">Agendar no WhatsApp</a></li>
+                    <li><a href="https://www.instagram.com/suabarbearia" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                    <li><a href="https://maps.google.com" target="_blank" rel="noopener noreferrer">Como Chegar (Endereço)</a></li>
+                </ul>
+            </section>
+
+        </main>
+
+        <footer> <!-- Rodapé -->
+            <p>© 2026 Barbearia Nexus</p>
+        </footer>
+
+    </div>
+    <script src="principal.js"></script>
+</body>
+</html>
